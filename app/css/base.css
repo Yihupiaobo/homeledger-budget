@@ -1,0 +1,38 @@
+:root {
+  --ink: #22302a;
+  --ink-soft: #5a6b62;
+  --paper: #f7f4ec;
+  --card: #fffdf8;
+  --line: #e3ddcd;
+  --green: #2e7d52;
+  --green-dark: #1f5c3a;
+  --green-soft: #e2efe4;
+  --amber: #c07f24;
+  --amber-soft: #f7ecd7;
+  --red: #b3402e;
+  --red-soft: #f9e4de;
+  --blue: #38618c;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+}
+h1 { font-size: 1.55rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 1.12rem; margin: 0 0 10px; }
+h3 { font-size: 1rem; margin: 0 0 6px; }
+p { margin: 0 0 8px; }
+a { color: var(--green-dark); }
+button, input, select { font: inherit; }
+.muted { color: var(--ink-soft); }
+.small { font-size: 0.85rem; }
+.money-in { color: var(--green-dark); font-weight: 600; }
+.money-out { color: var(--ink); }
+.neg { color: var(--red); font-weight: 600; }
+.pos { color: var(--green-dark); font-weight: 600; }

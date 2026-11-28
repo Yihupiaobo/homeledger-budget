@@ -1,0 +1,38 @@
+.topbar {
+  display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap;
+  padding: 18px 22px 6px; max-width: 1080px; margin: 0 auto;
+}
+.brand {
+  font-size: 1.45rem; font-weight: 700; color: var(--ink); text-decoration: none;
+  display: inline-flex; align-items: center; gap: 9px;
+}
+.brand-mark {
+  background: var(--green); color: #fff; width: 32px; height: 32px;
+  border-radius: 9px; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1.05rem;
+}
+.brand-sub { color: var(--ink-soft); margin: 0; font-size: 0.92rem; }
+.mainnav {
+  display: flex; gap: 4px; flex-wrap: wrap; max-width: 1080px; margin: 8px auto 0;
+  padding: 0 22px; border-bottom: 2px solid var(--line);
+}
+.mainnav a {
+  padding: 9px 13px; text-decoration: none; color: var(--ink-soft); font-weight: 600;
+  border-radius: 10px 10px 0 0; font-size: 0.95rem;
+}
+.mainnav a:hover { color: var(--ink); background: var(--green-soft); }
+.mainnav a.active { color: var(--green-dark); box-shadow: inset 0 -3px 0 var(--green); }
+.view { max-width: 1080px; margin: 0 auto; padding: 22px; }
+.foot { max-width: 1080px; margin: 0 auto; padding: 8px 22px 30px; color: var(--ink-soft); font-size: 0.88rem; }
+.grid { display: grid; gap: 16px; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.section { margin-top: 22px; }
+@media (max-width: 760px) {
+  .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  .view { padding: 16px 14px; }
+  .topbar { padding: 14px 14px 4px; }
+  .mainnav { padding: 0 10px; overflow-x: auto; flex-wrap: nowrap; }
+  .mainnav a { white-space: nowrap; padding: 8px 10px; }
+  h1 { font-size: 1.32rem; }
+}
